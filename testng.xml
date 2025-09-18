@@ -3,32 +3,32 @@
 <suite name="All Test Suite">
     <test verbose="2" preserve-order="true" name="C:/Users/Deepti Pandit/IdeaProjects/Metis-UI-Test">
         <classes>
-            <class name="All_Types_Http_Upload.Chrome_Test">
+            <class name="Chrome_browser_Tests.All_Types">
                 <methods>
                     <include name="testMetis1"/>
                 </methods>
             </class>
-            <class name="All_Types_Http_Upload.Edge_Test">
+            <class name="Edge_Browser_Tests.All_Types">
                 <methods>
                     <include name="EdgeTest"/>
                 </methods>
             </class>
-            <class name="All_Types_Http_Upload.Firefox_Test">
+            <class name="Firefox_Browser_Tests.All_Types">
                 <methods>
                     <include name="FirefoxTest"/>
                 </methods>
             </class>
-            <class name="Date_Normalization.Chrome_Test">
+            <class name="Chrome_browser_Tests.Date_Normalization">
                 <methods>
                     <include name="testMetis1"/>
                 </methods>
             </class>
-            <class name="Date_Normalization.Edge_Test">
+            <class name="Chrome_browser_Tests.Edge_Test">
                 <methods>
                     <include name="EdgeTest"/>
                 </methods>
             </class>
-            <class name="Date_Normalization.Firefox_Test">
+            <class name="Firefox_Browser_Tests.Date_Normalization">
                 <methods>
                     <include name="FirefoxTest"/>
                 </methods>
@@ -43,62 +43,62 @@
                     <include name="FirefoxTest"/>
                 </methods>
             </class>
-            <class name="Duplicates.Chrome_Test">
+            <class name="Chrome_browser_Tests.Duplicates">
                 <methods>
                     <include name="testMetis1"/>
                 </methods>
             </class>
-            <class name="Duplicates.Edge_Test">
+            <class name="Edge_Browser_Tests.Duplicates">
                 <methods>
                     <include name="EdgeTest"/>
                 </methods>
             </class>
-            <class name="Duplicates.Firefox_Test">
+            <class name="Firefox_Browser_Tests.Duplicates">
                 <methods>
                     <include name="FirefoxTest"/>
                 </methods>
             </class>
-            <class name="Empty_Dataset.Chrome_Test">
+            <class name="Chrome_browser_Tests.Empty_Dataset">
                 <methods>
                     <include name="testMetis1"/>
                 </methods>
             </class>
-            <class name="Empty_Dataset.Edge_Test">
+            <class name="Edge_Browser_Tests.Empty_Dataset">
                 <methods>
                     <include name="EdgeTest"/>
                 </methods>
             </class>
-            <class name="Empty_Dataset.Firefox_Test">
+            <class name="Firefox_Browser_Tests.Empty_Dataset">
                 <methods>
                     <include name="FirefoxTest"/>
                 </methods>
             </class>
-            <class name="Illegal_Enrichment.Chrome_Test">
+            <class name="Chrome_browser_Tests.Illegal_enrichment">
                 <methods>
                     <include name="testMetis1"/>
                 </methods>
             </class>
-            <class name="Illegal_Enrichment.Edge_Test">
+            <class name="Edge_Browser_Tests.Illegal_Enrichment">
                 <methods>
                     <include name="EdgeTest"/>
                 </methods>
             </class>
-            <class name="Illegal_Enrichment.Firefox_Test">
+            <class name="Firefox_Browser_Tests.Illegal_Enrichment">
                 <methods>
                     <include name="FirefoxTest"/>
                 </methods>
             </class>
-            <class name="Large_Dataset.Chrome_Test">
+            <class name="Chrome_browser_Tests.Large_Dataset">
                 <methods>
                     <include name="testMetis1"/>
                 </methods>
             </class>
-            <class name="Large_Dataset.Edge_Test">
+            <class name="Edge_Browser_Tests.Large_Dataset">
                 <methods>
                     <include name="EdgeTest"/>
                 </methods>
             </class>
-            <class name="Large_Dataset.Firefox_Test">
+            <class name="Firefox_Browser_Tests.Large_Dataset">
                 <methods>
                     <include name="FirefoxTest"/>
                 </methods>
